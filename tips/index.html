@@ -104,6 +104,9 @@
   }
   .read-card + .read-card { margin-top: 20px; }
   .read-card.solo { grid-template-columns: 1fr; }
+  .read-card .cover { margin: 0; justify-self: end; width: min(100%, 280px); }
+  .read-card .cover img { width: 100%; height: auto; border-radius: 14px; box-shadow: var(--shadow); }
+  @media (max-width: 860px) { .read-card .cover { justify-self: start; width: min(100%, 220px); order: -1; } }
   .read-more { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 24px 0 0; font-size: 16px; }
   .read-card .src { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
   .read-card h3 { margin: 0 0 10px; font-size: clamp(26px, 3vw, 36px); line-height: 1.05; text-wrap: balance; }
@@ -136,7 +139,7 @@
   <p class="notice"><strong>Reklam:</strong> alla länkar på sidan är reklamlänkar till amazon.se. Som Amazon-associate tjänar jag pengar på kvalificerande köp. Du betalar inget extra.</p>
 </header>
 <main class="wrap list">
-      <article class="read-card solo">
+      <article class="read-card book">
         <div>
           <p class="src">Bok · Min egen · Reklamlänk</p>
           <h3 class="display"><a href="https://www.amazon.se/dp/B0CKW3PXCN?tag=martinizi-21" rel="sponsored nofollow noopener">Lust and Desire</a></h3>
@@ -144,6 +147,9 @@
           <a class="btn" href="https://www.amazon.se/dp/B0CKW3PXCN?tag=martinizi-21" rel="sponsored nofollow noopener">Se på Amazon <span class="arrow" aria-hidden="true">→</span></a>
           <p class="ad">Reklamlänk till amazon.se</p>
         </div>
+        <figure class="cover">
+          <img src="lust-and-desire.jpg" alt="Omslaget till Lust and Desire: en kvinna i röd klänning med ett rött sidenband knutet runt handlederna." width="640" height="800" loading="lazy" decoding="async">
+        </figure>
       </article>
       <article class="read-card">
         <div>

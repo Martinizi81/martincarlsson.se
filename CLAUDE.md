@@ -122,6 +122,9 @@ Live på https://martincarlsson.se sedan 2026-09-26 (GitHub Pages, egen domän, 
   ASIN B0CKW3PXCN; uppgifterna bekräftade via Martins skärmdump av boksidan). Den ligger medvetet bara på /tips/ (noindex), inte på startsidan
   och inte i schema.org, så att titeln inte kopplas till hans namn i Google. Ändra
   inte det utan att Martin uttryckligen ber om det.
+  Omslaget (tips/lust-and-desire.jpg, 640x800, utan EXIF) är högra halvan av Martins
+  egen omslagsfil (fram- och baksida i en bild). Enda bilden på /tips/; övriga kort
+  får bara bilder om Martin skickar egna foton.
 - Sidtitel och og:title (sedan 2026-11-01): "Martin Carlsson, Tierp – LF Gävleborg
   och Supportifier" (Martins val av förkortning), så att Google-resultatet skiljer
   honom från andra Martin Carlsson. Ordet "Länsförsäkringar" finns kvar i
