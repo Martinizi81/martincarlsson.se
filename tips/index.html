@@ -103,6 +103,7 @@
     padding: clamp(24px, 4vw, 40px); box-shadow: var(--shadow);
   }
   .read-card + .read-card { margin-top: 20px; }
+  .read-card.solo { grid-template-columns: 1fr; }
   .read-more { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 24px 0 0; font-size: 16px; }
   .read-card .src { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
   .read-card h3 { margin: 0 0 10px; font-size: clamp(26px, 3vw, 36px); line-height: 1.05; text-wrap: balance; }
@@ -131,10 +132,19 @@
 <header class="wrap page-head">
   <p class="eyebrow">Tips · Innehåller reklamlänkar</p>
   <h1 class="display">Prylar jag köper igen.</h1>
-  <p class="intro">Allt här har jag köpt själv och skulle köpa igen. Inget är sponsrat och ingen har bett mig skriva om det.</p>
+  <p class="intro">Allt här har jag köpt själv och skulle köpa igen. Inget är sponsrat och ingen har bett mig skriva om det. Boken överst har jag skrivit själv.</p>
   <p class="notice"><strong>Reklam:</strong> alla länkar på sidan är reklamlänkar till amazon.se. Som Amazon-associate tjänar jag pengar på kvalificerande köp. Du betalar inget extra.</p>
 </header>
 <main class="wrap list">
+      <article class="read-card solo">
+        <div>
+          <p class="src">Bok · Min egen · Reklamlänk</p>
+          <h3 class="display"><a href="https://www.amazon.se/dp/B0CKW3PXCN?tag=martinizi-21" rel="sponsored nofollow noopener">Lust and Desire</a></h3>
+          <p class="sub">Romantisk roman av Martin Carlsson. Ja, det är jag som har skrivit den. Finns bara på Amazon.</p>
+          <a class="btn" href="https://www.amazon.se/dp/B0CKW3PXCN?tag=martinizi-21" rel="sponsored nofollow noopener">Se på Amazon <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="ad">Reklamlänk till amazon.se</p>
+        </div>
+      </article>
       <article class="read-card">
         <div>
           <p class="src">Laddare · Reklamlänk</p>

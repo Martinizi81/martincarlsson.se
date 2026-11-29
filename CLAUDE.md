@@ -116,6 +116,12 @@ Live på https://martincarlsson.se sedan 2026-09-26 (GitHub Pages, egen domän, 
   noindex, finns inte i sitemap.xml och länkas inte från startsidan: Martin delar
   adressen själv. Lägg bara till produkter Martin själv skickar. Martin har sagt att
   LF är ok med detta (2026-11-17). Egen kopia av CSS:en, som lasvart/.
+  Överst (sedan 2026-11-29): Martins egen bok "Lust and Desire" (romantisk roman,
+  "tantsnusk" med hans ord; författarnamn Martin Carlsson; finns bara på Amazon,
+  ASIN B0CKW3PXCN). Den ligger medvetet bara på /tips/ (noindex), inte på startsidan
+  och inte i schema.org, så att titeln inte kopplas till hans namn i Google. Ändra
+  inte det utan att Martin uttryckligen ber om det. Format, språk och utgivningsår är
+  inte bekräftade (amazon.se svarade 503), så de står inte på kortet.
 - Sidtitel och og:title (sedan 2026-11-01): "Martin Carlsson, Tierp – LF Gävleborg
   och Supportifier" (Martins val av förkortning), så att Google-resultatet skiljer
   honom från andra Martin Carlsson. Ordet "Länsförsäkringar" finns kvar i
