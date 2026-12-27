@@ -32,6 +32,9 @@ Live på https://martincarlsson.se sedan 2026-09-26 (GitHub Pages, egen domän, 
 - Filer: index.html (allt innehåll, CSS, JavaScript och schema.org Person-markering i
   en fil), martin-carlsson.jpg (porträtt 880x1100, ~145 KB), martin-carlsson-og.jpg
   (delningsbild 1200x630 för og:image), robots.txt, sitemap.xml, .nojekyll, CNAME.
+- Flikikon (sedan 2026-12-27): favicon.ico (16/32/48), favicon-192.png och
+  apple-touch-icon.png i roten: "MC" i krämvitt på mörk rundad kvadrat med orange
+  streck. Länkas från alla tre sidorna. Ritad med Pillow och typsnittet Inter.
 - sitemap.xml: uppdatera <lastmod> till datumet för den senaste innehållsändringen
   i samma PR som ändrar index.html (inte för ändringar som bara rör CLAUDE.md).
 - CNAME innehåller `martincarlsson.se` och skapades av GitHub när domänen kopplades.
@@ -113,13 +116,13 @@ Live på https://martincarlsson.se sedan 2026-09-26 (GitHub Pages, egen domän, 
   Amazons upplysningstext ("Som Amazon-associate tjänar jag pengar på kvalificerande
   köp"). Inga priser och inga produktbilder (Amazons regler). Citaten är Martins egna
   ord, ordagrant; faktaraden är neutral och hämtad från produktsidan. Sidan har
-  noindex, finns inte i sitemap.xml och länkas inte från startsidan: Martin delar
-  adressen själv. Lägg bara till produkter Martin själv skickar. Martin har sagt att
+  noindex och finns inte i sitemap.xml. Sedan 2026-12-27 länkas den från startsidans
+  sidfot ("Tips"), på Martins begäran; inga andra länkar dit från startsidan. Lägg bara till produkter Martin själv skickar. Martin har sagt att
   LF är ok med detta (2026-11-17). Egen kopia av CSS:en, som lasvart/.
   Överst (sedan 2026-11-29): Martins egen bok "Lust and Desire" (erotisk novell,
   "tantsnusk" med hans ord; engelska, pocket, 25 sidor, utgiven 2023-10-07, Amazons
   kategori Erotica; författarnamn Martin Carlsson; finns bara på Amazon,
-  ASIN B0CKW3PXCN; uppgifterna bekräftade via Martins skärmdump av boksidan). Den ligger medvetet bara på /tips/ (noindex), inte på startsidan
+  ASIN B0CKW3PXCN; uppgifterna bekräftade via Martins skärmdump av boksidan). Den ligger medvetet bara på /tips/ (noindex), nämns inte på startsidan
   och inte i schema.org, så att titeln inte kopplas till hans namn i Google. Ändra
   inte det utan att Martin uttryckligen ber om det.
   Omslaget (tips/lust-and-desire.jpg, 640x800, utan EXIF) är högra halvan av Martins
